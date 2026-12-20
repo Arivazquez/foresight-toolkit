@@ -1,4 +1,4 @@
-# 08 · Tres horizontes
+# 08 - Tres horizontes
 
 ## Qué es
 Un marco (desarrollado por Bill Sharpe y el International Futures Forum) que muestra cómo conviven tres sistemas en el tiempo:
