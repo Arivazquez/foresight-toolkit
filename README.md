@@ -1,105 +1,66 @@
-# Ejemplo aplicado · El futuro de la belleza en 2035
+# Toolkit de Cultural Foresight
 
-> **Nota:** este ejemplo es **ilustrativo**. Las señales están descritas de forma genérica para mostrar cómo funciona el proceso; no son datos verificados ni citan marcas concretas. Sustitúyelas por tus propias señales con fuente.
+Métodos y plantillas abiertas para explorar el futuro de la cultura, el consumo y las marcas.
 
-**Pregunta de foco:** ¿Cómo cambiará la relación de las personas con la belleza y el cuidado personal en Europa de aquí a 2035?
+Este repositorio reúne los métodos de foresight que más uso en proyectos de estrategia cultural, explicados de forma práctica y con plantillas listas para copiar. Está pensado para estrategas, equipos de marca, investigadores de tendencias y cualquiera que quiera pasar de "esto es una tendencia" a "esto es lo que puede significar para nosotros en 2030".
+
+> **Cultural foresight** no intenta predecir el futuro. Intenta ampliar el abanico de futuros posibles para tomar mejores decisiones hoy.
 
 ---
 
-## 1. Horizon scanning: señales seleccionadas
-
-| ID | Señal | Dimensión | Madurez |
-|---|---|---|---|
-| S01 | Aplicaciones que analizan la piel con la cámara del móvil y recomiendan rutinas | Tecnológica | Tendencia emergente |
-| S02 | Comunidades online que rechazan los filtros faciales y comparten piel sin retocar | Cultural | Señal débil |
-| S03 | Envases rellenables en puntos de venta físicos | Ecológica | Tendencia emergente |
-| S04 | Rutinas de cuidado para hombres mayores de 60 años | Social | Señal débil |
-| S05 | Regulación más estricta sobre afirmaciones "clean" y "natural" | Legal | Tendencia emergente |
-| S06 | Cosmética basada en biotecnología (ingredientes fermentados o cultivados en laboratorio) | Tecnológica / Ecológica | Tendencia emergente |
-| S07 | La salud mental entra en el lenguaje de la belleza ("skincare como autocuidado") | Cultural | Tendencia consolidada |
-
-## 2. STEEP: fuerzas de cambio
-
-| Dimensión | Fuerza de cambio | Señales |
-|---|---|---|
-| Social | Envejecimiento de la población y longevidad activa | S04 |
-| Cultural | Búsqueda de autenticidad frente a la imagen perfecta | S02, S07 |
-| Tecnológica | Personalización mediante IA y diagnóstico en casa | S01 |
-| Tecnológica | Biotecnología aplicada a ingredientes | S06 |
-| Ecológica | Presión por la circularidad y la reducción de envases | S03 |
-| Legal | Control regulatorio del greenwashing | S05 |
-| Económica | Polarización del consumo entre lujo y precio bajo | – |
-
-## 3. Matriz impacto / incertidumbre
-
-| Fuerza | Impacto | Incertidumbre | Cuadrante |
-|---|---|---|---|
-| Envejecimiento de la población | 5 | 1 | Tendencia determinante |
-| Control del greenwashing | 4 | 2 | Tendencia determinante |
-| Personalización mediante IA | 5 | 4 | **Incertidumbre crítica** |
-| Autenticidad frente a imagen perfecta | 5 | 5 | **Incertidumbre crítica** |
-| Biotecnología en ingredientes | 4 | 3 | Vigilar de cerca |
-| Polarización del consumo | 3 | 3 | Vigilar |
-
-**Ejes elegidos para los escenarios:**
-- **Eje 1. Papel de la tecnología en la belleza:** asistida y opcional ↔ omnipresente y basada en datos.
-- **Eje 2. Ideal estético dominante:** perfección optimizada ↔ autenticidad e imperfección.
-
-## 4. Escenarios 2x2
+## Cómo está organizado
 
 ```
-                    Autenticidad e imperfección
-                              │
-     "Belleza artesana"       │       "Piel con datos"
-                              │
-Tecnología opcional ──────────┼────────── Tecnología omnipresente
-                              │
-     "Lujo del retoque"       │       "Algoritmo del espejo"
-                              │
-                    Perfección optimizada
+foresight-toolkit/
+├── metodos/        Guías paso a paso de cada método
+├── plantillas/     Plantillas listas para usar (Markdown y CSV)
+├── ejemplos/       Casos aplicados de principio a fin
+└── recursos/       Glosario y lecturas recomendadas
 ```
 
-**Tendencias determinantes en los cuatro escenarios:** población más envejecida y regulación estricta de las afirmaciones medioambientales.
+## Los métodos
 
-### Piel con datos (tecnología omnipresente + autenticidad)
-La tecnología no se usa para corregir sino para comprender. Los espejos inteligentes y los sensores informan del estado real de la piel, el sueño o el estrés, y la belleza se vive como salud. Las marcas ganadoras son las que interpretan datos con transparencia y respetan la privacidad. **Señal temprana hoy:** S01 + S07.
+| # | Método | Para qué sirve | Tiempo | Plantilla |
+|---|--------|----------------|--------|-----------|
+| 01 | [Horizon scanning](metodos/01-horizon-scanning.md) | Detectar señales de cambio de forma sistemática | Continuo | [radar-senales.csv](plantillas/radar-senales.csv) |
+| 02 | [Tarjeta de señal](metodos/02-tarjeta-de-senal.md) | Documentar una señal débil de forma comparable | 15 min | [tarjeta-senal.md](plantillas/tarjeta-senal.md) |
+| 03 | [STEEP(LE)](metodos/03-steep.md) | Mapear fuerzas de cambio por dimensión | 1–2 h | [steep.csv](plantillas/steep.csv) |
+| 04 | [Matriz impacto / incertidumbre](metodos/04-matriz-impacto-incertidumbre.md) | Priorizar fuerzas y encontrar ejes críticos | 1 h | [matriz-impacto-incertidumbre.csv](plantillas/matriz-impacto-incertidumbre.csv) |
+| 05 | [Escenarios 2x2](metodos/05-escenarios-2x2.md) | Construir cuatro futuros contrastados | Medio día | [escenarios-2x2.md](plantillas/escenarios-2x2.md) |
+| 06 | [Rueda de futuros](metodos/06-rueda-de-futuros.md) | Explorar consecuencias en cadena de un cambio | 45 min | [rueda-de-futuros.md](plantillas/rueda-de-futuros.md) |
+| 07 | [Cono de futuros](metodos/07-cono-de-futuros.md) | Distinguir futuros probables, plausibles y preferibles | 1 h | [cono-de-futuros.md](plantillas/cono-de-futuros.md) |
+| 08 | [Tres horizontes](metodos/08-tres-horizontes.md) | Conectar el presente con el cambio sistémico | 1–2 h | [tres-horizontes.md](plantillas/tres-horizontes.md) |
+| 09 | [Backcasting](metodos/09-backcasting.md) | Diseñar el camino desde un futuro deseado hasta hoy | Medio día | [backcasting.md](plantillas/backcasting.md) |
 
-### Algoritmo del espejo (tecnología omnipresente + perfección)
-La IA define y actualiza constantemente un canon estético personalizado. Los filtros pasan de la pantalla al tratamiento: productos y procedimientos se ajustan para acercarse a la "mejor versión" calculada. Crece la presión estética y aparece un mercado de "desintoxicación digital de la imagen". **Señal temprana hoy:** uso masivo de filtros de embellecimiento.
+## Un flujo de trabajo típico
 
-### Belleza artesana (tecnología opcional + autenticidad)
-Rechazo a la sobreexposición digital. Ganan los rituales lentos, lo local, los ingredientes trazables y el conocimiento heredado. La belleza se vuelve comunitaria y de proximidad. **Señal temprana hoy:** S02 + S03.
+Los métodos funcionan solos, pero encadenados forman un proceso completo:
 
-### Lujo del retoque (tecnología opcional + perfección)
-La perfección vuelve a ser un símbolo de estatus, pero se consigue en clínicas y espacios exclusivos, no en apps. La brecha entre quien puede pagarla y quien no se agranda. **Señal temprana hoy:** crecimiento de la medicina estética de lujo.
+1. **Escanear** el entorno y recoger señales (01, 02).
+2. **Agrupar** las señales en fuerzas de cambio con STEEP (03).
+3. **Priorizar** las fuerzas según impacto e incertidumbre (04).
+4. **Construir** escenarios con las dos incertidumbres críticas (05).
+5. **Explorar** implicaciones con la rueda de futuros (06).
+6. **Elegir** un futuro preferible y situarlo en el cono (07).
+7. **Planificar** el camino de vuelta con tres horizontes y backcasting (08, 09).
 
-## 5. Rueda de futuros: "La piel se mide en casa"
+En [ejemplos/belleza-2035](ejemplos/belleza-2035/README.md) puedes ver este flujo aplicado de principio a fin al sector belleza.
 
-```mermaid
-graph LR
-  C((La piel se mide en casa)) --> A[Rutinas hiperpersonalizadas]
-  C --> B[Datos de piel como dato de salud]
-  C --> D[Menos confianza en el consejo en tienda]
-  A --> A1[Fórmulas fabricadas bajo demanda]
-  A1 --> A11[Fábricas pequeñas cerca del consumidor]
-  B --> B1[Regulación de privacidad específica]
-  B --> B2[Alianzas entre marcas de belleza y aseguradoras]
-  D --> D1[La tienda se convierte en espacio de experiencia]
-```
+## Cómo usar las plantillas
 
-**Oportunidad:** servicios de interpretación de datos de piel con garantía de privacidad.
-**Riesgo:** pérdida de control si los datos quedan en manos de plataformas tecnológicas.
+- **Markdown (.md):** cópialas en Notion, Obsidian, Google Docs o tu editor favorito.
+- **CSV (.csv):** ábrelas en Excel, Google Sheets o Airtable. Las cabeceras están pensadas para que puedas filtrar y ordenar.
+- **En taller:** cada guía incluye preguntas para facilitar la sesión en grupo.
 
-## 6. Futuro preferible y backcasting
+## Recursos
 
-**Futuro preferible (2035):** _"Nuestra marca ayuda a las personas a entender y cuidar su piel en cualquier etapa de la vida, con tecnología transparente y productos circulares."_
+- [Glosario](recursos/glosario.md) de términos de foresight.
+- [Lecturas recomendadas](recursos/lecturas.md) para profundizar.
 
-| Etapa | Qué tuvo que pasar |
-|---|---|
-| 2035 | El 80% de los productos se vende en formato rellenable y la marca ofrece diagnóstico propio con datos en poder del usuario |
-| 2032 | Lanzamiento de una línea pensada para la piel madura, sin lenguaje "antiedad" |
-| 2029 | Red de puntos de recarga en tiendas y alianza con un laboratorio de biotecnología |
-| 2027 | Piloto de diagnóstico de piel con política de datos abierta y auditada |
-| Hoy | Auditoría de afirmaciones medioambientales y escucha de comunidades de piel real |
+## Contribuir
 
-**Primeras acciones:** auditar las afirmaciones "clean" actuales, entrevistar a consumidores de más de 60 años y lanzar un radar de señales mensual sobre tecnología de diagnóstico.
+¿Usas otro método o has adaptado una plantilla? Abre un issue o una pull request. Consulta [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licencia
+
+Contenido bajo [Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE). Puedes usarlo, adaptarlo y compartirlo citando la fuente.
