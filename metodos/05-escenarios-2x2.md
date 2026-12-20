@@ -1,4 +1,4 @@
-# 05 · Escenarios 2x2
+# 05 - Escenarios 2x2
 
 ## Qué es
 El método de escenarios más extendido (popularizado por Shell y la Global Business Network). Cruza **dos incertidumbres críticas** para obtener **cuatro futuros** distintos, plausibles y desafiantes. No son predicciones: son herramientas para poner a prueba estrategias.
