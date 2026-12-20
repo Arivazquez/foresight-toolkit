@@ -1,4 +1,4 @@
-# 06 · Rueda de futuros (Futures Wheel)
+# 06 - Rueda de futuros (Futures Wheel)
 
 ## Qué es
 Un método creado por Jerome C. Glenn en 1971 para explorar las **consecuencias directas e indirectas** de un cambio. Pones el cambio en el centro y dibujas anillos de impactos de primer, segundo y tercer orden.
