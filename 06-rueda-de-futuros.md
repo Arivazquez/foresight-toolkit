@@ -12,7 +12,7 @@ Un método creado por Jerome C. Glenn en 1971 para explorar las **consecuencias 
 - Para encontrar oportunidades no evidentes (suelen estar en el segundo o tercer anillo).
 
 ## Pasos
-1. **Escribe el cambio en el centro**, formulado como un hecho: "El 50% de los cosméticos se personalizan con IA".
+1. **Escribe el cambio en el centro**, formulado como un hecho: "El [X]% de [producto] se [acción]".
 2. **Primer anillo:** consecuencias directas (3–6).
 3. **Segundo anillo:** consecuencias de cada consecuencia.
 4. **Tercer anillo:** sigue hasta que aparezcan efectos sorprendentes.
