@@ -1,4 +1,4 @@
-# 03 · STEEP(LE)
+# 03 - STEEP(LE)
 
 ## Qué es
 Un marco para clasificar las **fuerzas de cambio** en dimensiones: **S**ocial, **T**ecnológica, **E**conómica, **E**cológica (medioambiental) y **P**olítica. La versión ampliada añade **L**egal y **É**tica. Su función es asegurar que miras el panorama completo, no solo lo que te resulta familiar.
