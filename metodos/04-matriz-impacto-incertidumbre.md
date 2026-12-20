@@ -1,4 +1,4 @@
-# 04 · Matriz impacto / incertidumbre
+# 04 - Matriz impacto / incertidumbre
 
 ## Qué es
 Una matriz que sitúa cada fuerza de cambio según su **impacto** sobre tu pregunta de foco y su **grado de incertidumbre**. Separa lo que es casi seguro (y debes planificar) de lo que es incierto (y debes explorar con escenarios).
