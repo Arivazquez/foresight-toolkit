@@ -7,7 +7,7 @@
 - Stuart Candy y Jake Dunagan, trabajos sobre futuros experienciales y *design fiction*.
 
 ## Artículos y marcos
-- Joseph Voros, "A generic foresight process framework" (2003). Origen del cono de futuros en su forma más usada.
+- Joseph Voros, "A generic foresight process framework" (2003). Marco de proceso de foresight. Voros popularizó la versión más usada del cono de futuros, cuyo origen es de Hancock y Bezold.
 - Jerome C. Glenn, "The Futures Wheel", en *Futures Research Methodology* (The Millennium Project).
 - Sohail Inayatullah, *Causal Layered Analysis*. Un método para analizar los mitos y metáforas detrás de los cambios.
 
