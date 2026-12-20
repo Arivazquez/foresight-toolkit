@@ -1,4 +1,4 @@
-# 09 · Backcasting
+# 09 - Backcasting
 
 ## Qué es
 Un método que parte de un **futuro deseado** y trabaja **hacia atrás** para identificar los hitos, decisiones y acciones necesarias para llegar a él. Es el complemento natural de los escenarios: los escenarios exploran, el backcasting planifica.
