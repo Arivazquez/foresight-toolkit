@@ -1,4 +1,4 @@
-# 07 · Cono de futuros
+# 07 - Cono de futuros
 
 ## Qué es
 Un modelo visual (desarrollado por Joseph Voros a partir de trabajo de Hancock y Bezold) que muestra que el futuro no es uno solo sino un abanico que se abre con el tiempo:
